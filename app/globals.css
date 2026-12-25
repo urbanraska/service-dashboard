@@ -1,0 +1,59 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: #f5f6fa;
+  color: #192239;
+  font: 14px/1.5 "Segoe UI", Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main { width: min(1120px, 94%); margin: 38px auto 60px; display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr) }
+header, h1, article h2, label { display: flex; align-items: center; gap: 10px }
+header { justify-content: space-between; flex-wrap: wrap; margin-bottom: 6px }
+h1, h2, p { margin: 0 }
+h1 { font-size: 30px; letter-spacing: -1px; line-height: 1.25 }
+h1 i { background: #5044cb; color: white; padding: 8px; border-radius: 10px; display: flex }
+header p { margin-top: 8px; font-weight: 600 }
+header span, label, article p, .quality span { color: #59647a; font-weight: 400 }
+header span { border-left: 1px solid #cbd0de; padding-left: 12px; margin-left: 9px }
+select, article, .panel { background: white; border: 1px solid #dde1ec; border-radius: 13px; box-shadow: 0 2px 4px #26365c05 }
+select { font: inherit; color: #192239; padding: 10px 14px; border-radius: 8px; min-width: 185px; cursor: pointer }
+:focus-visible { outline: 3px solid #7369e5; outline-offset: 2px }
+h2, .quality summary { font-size: 17px; font-weight: 600; letter-spacing: -.25px }
+.banner { border: 1px solid; border-radius: 12px; padding: 15px 20px; display: flex; gap: 12px }
+.banner svg { flex-shrink: 0; margin-top: 3px }
+.warning { color: #804009; background: #fff7e8; border-color: #f4d49d }
+.clear { background: #e8faf1; color: #176343; border-color: #bae5d1 }
+.banner span { display: inline-block; margin: 3px 22px 3px 0 }
+summary { cursor: pointer }
+.banner summary { font-size: 13px; font-weight: 600; margin: 3px 0 }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px }
+article { padding: 19px 22px }
+article h2 { color: #414e67; font-size: 15px; letter-spacing: 0 }
+article svg { color: #594ac9 }
+article strong { display: block; font-size: 34px; letter-spacing: -1px; margin: 7px 0 2px }
+.panel h2, .quality summary { padding: 17px 22px }
+.scroll { overflow-x: auto; border-radius: 0 0 13px 13px }
+table { border-collapse: collapse; width: 100%; white-space: nowrap; text-align: right }
+td, th { padding: 11px 16px; border-top: 1px solid #ebedf4; font-weight: 400 }
+tr > :first-child { text-align: left; padding-left: 22px }
+tr > :last-child { padding-right: 22px }
+thead { color: #56637c; background: #f8f9fc; font-size: 13px }
+th { font-weight: 600 }
+.flag { background: #fffbf3 }
+.flag td:last-child { color: #a7420b; font-weight: 600 }
+small { border-radius: 5px; color: #8e4304; background: #ffebc6; margin-left: 10px; padding: 3px 7px }
+.quality span { margin-left: 14px; font-size: 14px; letter-spacing: 0 }
+.quality table { font-size: 13px }
+.quality td { padding: 11px 12px }
+.quality td:last-child { text-align: left }
+[role=alert] { color: #a0291c }
+@media (max-width: 800px) {
+  main { width: 92%; margin-top: 22px; gap: 12px }
+  .cards { grid-template-columns: 1fr; gap: 10px }
+  article { display: grid; grid-template-columns: 1fr auto; padding: 15px }
+  article strong { grid-column: 2; grid-row: 1 / 3; font-size: 25px; align-self: center; margin: 0 }
+  article p { font-size: 13px; margin-top: 4px }
+  header span, .quality span { display: block; margin: 3px 0 0; padding: 0; border: none }
+  label, select { width: 100% }
+  .banner { padding: 14px }
+}
